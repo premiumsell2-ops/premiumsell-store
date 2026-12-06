@@ -75,7 +75,8 @@
     "description": "🚨 Important Usage Guidelines:\n\nOrder Delivery Within 6 hours. As soon as possible.\n\nJioHotstar Subscription – Private\n\nEnjoy unlimited entertainment with Hotstar Premium!\nWatch the latest movies, exclusive series, live sports (IPL, cricket, football & more), Disney+ content, and more in stunning HD quality.\n\n• Private Plan – 100% dedicated access, no interruptions.\n• Sharing Plan – Cost-effective option for casual viewers (limited device access).",
     "moreDetails": "Direct activation on your own mobile number • Full Duration Warranty",
     "variants": [
-      { "label": "1 MONTH WITH ADS", "mrp": 299, "price": 99 },
+      { "label": "1 MONTH WITH ADS", "mrp": 199, "price": 49 },
+      { "label": "1 MONTH(4K, WITHOUT ADS)", "mrp": 299, "price": 99 },
       { "label": "6 MONTHS WITH ADS", "mrp": 549, "price": 459 },
       { "label": "1 YEAR WITH ADS", "mrp": 899, "price": 749 },
       { "label": "1 YEAR (4K, WITHOUT ADS)", "mrp": 2199, "price": 1799 }
@@ -93,6 +94,7 @@
     "description": "*🚫 IMPORTANT RULES 🚫*\n\nOrder Delivery Within 6 hours. As soon as possible.\n\nOn Your Number - Private Subscription\nAll Device Usable - TV, SmartPhone, Lap, PC etc.",
     "moreDetails": "Direct activation on your own mobile number • Full 12 Months Warranty",
     "variants": [
+      { "label": "1 MONTH(4K, WITHOUT ADS)", "mrp": 299, "price": 99 },
       { "label": "12 MONTHS LIV PREMIUM", "mrp": 999, "price": 499 }
     ]
   },
