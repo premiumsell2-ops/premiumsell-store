@@ -130,5 +130,22 @@
       { "label": "6 MONTHS", "mrp": 1799, "price": 549 },
       { "label": "12 MONTHS", "mrp": 3599, "price": 999 }
     ]
-  }
-]
+  },
+  {
+  "id": "4-ott-combo",
+  "name": "4-in-1 OTT Mega Combo (Hotstar + SonyLIV + ZEE5 + Hoichoi)",
+  "category": "Combo Plans",
+  "image": "4ott-combo.jpeg",
+  "price": 99,
+  "mrp": 399,
+  "inStock": true,
+  "shortRule": "⚡ Instant Activation on Your Own Mobile Number | 3+ Devices Login Support",
+  "description": "🎬 4-in-1 OTT Mega Combo (1 Month):\n• Disney+ Hotstar\n• SonyLIV\n• ZEE5\n• Hoichoi\n\n✅ Direct Activation on Your Own Number\n✅ 3+ Devices Login Support (Mobile, TV & Laptop)\n✅ Full 1 Month Validity & Warranty Support",
+  "variants": [
+    {
+      "label": "1 Month (Own Number - 3+ Devices)",
+      "price": 99,
+      "mrp": 399,
+      "inStock": true
+    }
+  ]
